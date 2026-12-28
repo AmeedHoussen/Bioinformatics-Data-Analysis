@@ -1,10 +1,12 @@
 # Bioinformatics & Data Analysis Portfolio
 
+**[View the live portfolio — reports, results and interactive browser viewing](https://ameedhoussen.github.io/Bioinformatics-Data-Analysis/)**
+
 Academic coursework in Computer Science at the Technion. This portfolio presents the final project and Homework 1 from a bioinformatics course, focusing on data preparation, statistical reasoning, exploratory analysis and interpretation.
 
 ## 1. Final course project — Breast cancer gene expression analysis (TCGA-BRCA)
 
-[Open the full redacted report with original figures and R analysis](Final-Project/TCGA_BRCA_Analysis.html)
+[View the full report with original figures and R analysis](https://ameedhoussen.github.io/Bioinformatics-Data-Analysis/Final-Project/TCGA_BRCA_Analysis.html) · [HTML source](Final-Project/TCGA_BRCA_Analysis.html)
 
 **Objective:** Explore whether breast tumor gene-expression profiles form distinct groups and investigate the biological and statistical characteristics of those groups.
 
@@ -30,7 +32,7 @@ Academic coursework in Computer Science at the Technion. This portfolio presents
 
 ## 2. Homework 1 — Exploratory data analysis, statistics and sequence analysis
 
-[Open the portfolio summary with original figures](Homework-1/Exploratory_Data_Analysis.html)
+[View the portfolio summary with original figures](https://ameedhoussen.github.io/Bioinformatics-Data-Analysis/Homework-1/Exploratory_Data_Analysis.html) · [HTML source](Homework-1/Exploratory_Data_Analysis.html)
 
 **Objective:** Practice preparing heterogeneous datasets, selecting suitable statistical tests, and interpreting numerical results.
 
